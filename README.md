@@ -24,7 +24,7 @@
 
 ☆ SWE and Product Management  
 ☆ Computer Science and Politics @ USFCA  
-☆ Consulting Intern
+☆ Consulting Intern @ BravenX
 ☆ Graphic Designer and Video Game Creator
 
 <br>
