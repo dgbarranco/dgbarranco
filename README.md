@@ -24,7 +24,7 @@
 
 ☆ SWE and Product Management  
 ☆ Computer Science and Politics @ USFCA  
-☆ Research Assistant @ UCSF x USF Integrative Health and Communication Lab  
+☆ Consulting Intern
 ☆ Graphic Designer and Video Game Creator
 
 <br>
