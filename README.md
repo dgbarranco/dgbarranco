@@ -26,7 +26,6 @@
 ☆ Computer Science and Politics @ USFCA  
 ☆ Consulting Intern @ BravenX
 
-☆ Graphic Designer and Video Game Creator
 
 <br>
 
