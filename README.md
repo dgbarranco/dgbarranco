@@ -1,70 +1,85 @@
-<!-- Roboto Font -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-
-
-<!-- GREETING -->
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Roboto&weight=700&size=16&duration=4000&pause=1000&color=000000&center=true&vCenter=true&width=600&lines=%C2%B0%E2%80%A7+%F0%93%86%9D+%F0%93%86%9F+%F0%93%86%9E+%C2%B7%EF%BD%A1+Hello,+ya'll!+I'm+Drew!+%C2%B0%E2%80%A7+%F0%93%86%9D+%F0%93%86%9F+%F0%93%86%9E+%C2%B7%EF%BD%A1" />
+<img src="assets/drew-walking.gif" width="190" alt="Drew's chibi character walking with one light-blue and gray crossbody bag" />
+
+# Hello, ya'll! I'm Drew!
+
+**Welcome to my little corner of the internet.**
+
+<img src="assets/board-star.png" width="340" alt="Pastel wooden Animal Crossing-inspired bulletin board decoration" />
 
 </div>
 
-<hr style="border: 2px solid #d9d9d9;">
+<table>
+  <tr>
+    <td align="center" width="38%">
+      <img src="assets/drew-character.png" width="230" alt="Drew's chibi character with curly dark-brown hair, cream sweater vest, olive trousers, and one light-blue and gray crossbody bag" />
+    <br />
+      <img src="assets/board-plain.png" width="210" alt="Small wooden whiteboard decoration" />
+    <h2>About Me</h2>
+    <p align="left">
+      🌱 SWE and Product Management<br />
+      🎓 Computer Science and Politics @ USFCA<br />
+      💼 Consulting Intern @ BravenX
+    </p>
+    <p>
+      <strong>Portfolio</strong><br />
+      <a href="https://drewbarranco.com">drewbarranco.com</a>
+    </p>
+    <br />
+    <img src="assets/drew-working.png" width="280" alt="Drew working at a cozy wooden desk with a laptop, books, plant, and coffee mug" />
+    <p><em>Currently building, learning, and making things.</em></p>
+  </td>
+    <td align="center" width="62%">
+      <img src="assets/board-grid.png" width="100%" alt="Wooden-framed whiteboard with a subtle grid and pastel magnets" />
+      <h2>Explore My Work</h2>
+      <table>
+        <tr>
+          <td align="center">🌼</td>
+          <td>
+            <strong>1. Better Meeting Communication Engine</strong><br />
+            <a href="https://github.com/dgbarranco/Interview-Consensus-Engine">View project on GitHub</a>
+          </td>
+        </tr>
+        <tr>
+          <td align="center">🍃</td>
+          <td>
+            <strong>2. SF Horror Game</strong><br />
+            <a href="https://github.com/dgbarranco/SFHorrorTechBoardGame">View project on GitHub</a>
+          </td>
+        </tr>
+        <tr>
+          <td align="center">⭐</td>
+          <td>
+            <strong>3. Milo</strong><br />
+            <a href="https://github.com/theMajorly">View on GitHub</a>
+          </td>
+        </tr>
+        <tr>
+          <td align="center">🌷</td>
+          <td>
+            <strong>4. Meme Finder</strong><br />
+            <a href="https://github.com/dgbarranco/MemeFinder">View project on GitHub</a>
+          </td>
+        </tr>
+      </table>
+      <br />
+      <img src="assets/board-star.png" width="260" alt="Pastel wooden board with a star decoration" />
+      <h2>Come Visit</h2>
+      <p>
+        Thanks for stopping by my island!
+        <br />
+        <a href="https://drewbarranco.com">Visit my portfolio →</a>
+      </p>
+      <img src="assets/drew-picnic.png" width="320" alt="Drew enjoying a picnic on a pastel blanket with a basket, flowers, fruit, and a book" />
+    </td>
+  </tr>
+</table>
 
-<!-- ABOUT ME -->
+---
+
 <div align="center">
 
-<strong>｡𖦹°‧ About me ｡𖦹°‧</strong>
-
-</div>
-
-<br>
-
-☆ SWE and Product Management  
-☆ Computer Science and Politics @ USFCA  
-☆ Consulting Intern @ BravenX
-
-
-<br>
-
-Check my work out!
-
-<br>
-
-<a href="https://drewbarranco.com">
-  <img src="https://img.shields.io/badge/MY_PORTFOLIO-ADD8E6?style=for-the-badge&logoColor=black&labelColor=ADD8E6">
-</a>
-
-<br>
-
-<hr style="border: 2px solid #d9d9d9;">
-
-<!-- EXPLORE WORK -->
-<div align="center">
-
-<strong>𓇼 ⋆.˚ Explore my Work ⋆.˚ 𓇼</strong>
-
-<br><br>
-
-<a href="https://github.com/dgbarranco/Interview-Consensus-Engine">
-  <img src="https://img.shields.io/badge/BETTER_MEETING_COMMUNICATION_ENGINE-ADD8E6?style=for-the-badge&logoColor=black">
-</a>
-&nbsp;
-
-<a href="https://github.com/dgbarranco/SFHorrorTechBoardGame">
-  <img src="https://img.shields.io/badge/SF_HORROR_GAME-ADD8E6?style=for-the-badge&logoColor=black">
-</a>
-&nbsp;
-
-<a href="https://github.com/theMajorly">
-  <img src="https://img.shields.io/badge/MILO-ADD8E6?style=for-the-badge&logoColor=black">
-</a>
-&nbsp;
-
-<a href="https://github.com/dgbarranco/MemeFinder">
-  <img src="https://img.shields.io/badge/MEME_FINDER-ADD8E6?style=for-the-badge&logoColor=black">
-</a>
+*Made with a little code, a little creativity, and a lot of island spirit.* 🌿
 
 </div>
