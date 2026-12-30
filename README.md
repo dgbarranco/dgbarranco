@@ -10,14 +10,14 @@
 
 </div>
 
-## ｡𖦹°‧ about me
+## ｡𖦹°‧ About Me
 
 - Computer Science & Politics @ University of San Francisco
 - Software Engineering & Product Management
 - Co-Founder & Lead SWE @ theMajorly
 - Interested in technology, artificial intelligence, and public policy
 
-## ｡𖦹°‧ tech stack
+## ｡𖦹°‧ Skills
 
 ![Java](https://img.shields.io/badge/Java-B62832?style=for-the-badge)
 ![C](https://img.shields.io/badge/C-E9BA54?style=for-the-badge&logo=c&logoColor=black)
@@ -29,7 +29,7 @@
 ![Git](https://img.shields.io/badge/Git-E9BA54?style=for-the-badge&logo=git&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-B62832?style=for-the-badge&logo=linux&logoColor=white)
 
-## ｡𖦹°‧ my projects
+## ｡𖦹°‧ My Projects
 
 <table>
 <tr>
