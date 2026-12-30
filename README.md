@@ -73,11 +73,3 @@ A project centered around meme discovery.
 </td>
 </tr>
 </table>
-
----
-
-<div align="center">
-
-✷ Made with a little code and a little creativity. ✷
-
-</div>
